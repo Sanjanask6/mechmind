@@ -1,0 +1,344 @@
+Brand,Model,Part,Price,Severity
+HONDA,City,Bonnet,15000,Moderate
+HONDA,City,Bumper,10000,Moderate
+HONDA,City,Dickey,8000,Moderate
+HONDA,City,Door,20000,Severe
+HONDA,City,Fender,5000,Minor
+HONDA,City,Light,3000,Minor
+HONDA,City,Windshield,8000,Moderate
+HONDA,Amaze,Bonnet,12000,Moderate
+HONDA,Amaze,Bumper,8000,Moderate
+HONDA,Amaze,Dickey,6000,Moderate
+HONDA,Amaze,Door,18000,Severe
+HONDA,Amaze,Fender,4000,Minor
+HONDA,Amaze,Light,2500,Minor
+HONDA,Amaze,Windshield,7000,Moderate
+HONDA,WR-V,Bonnet,16000,Severe
+HONDA,WR-V,Bumper,11000,Moderate
+HONDA,WR-V,Dickey,9000,Moderate
+HONDA,WR-V,Door,22000,Severe
+HONDA,WR-V,Fender,6000,Moderate
+HONDA,WR-V,Light,3500,Minor
+HONDA,WR-V,Windshield,9000,Moderate
+HONDA,Jazz,Bonnet,14000,Moderate
+HONDA,Jazz,Bumper,9000,Moderate
+HONDA,Jazz,Dickey,7000,Moderate
+HONDA,Jazz,Door,19000,Severe
+HONDA,Jazz,Fender,4500,Minor
+HONDA,Jazz,Light,2800,Minor
+HONDA,Jazz,Windshield,8000,Moderate
+HONDA,HR-V,Bonnet,18000,Severe
+HONDA,HR-V,Bumper,12000,Moderate
+HONDA,HR-V,Dickey,10000,Moderate
+HONDA,HR-V,Door,24000,Severe
+HONDA,HR-V,Fender,7000,Moderate
+HONDA,HR-V,Light,4000,Minor
+HONDA,HR-V,Windshield,10000,Moderate
+HONDA,Pilot,Bonnet,22000,Severe
+HONDA,Pilot,Bumper,15000,Moderate
+HONDA,Pilot,Dickey,13000,Moderate
+HONDA,Pilot,Door,28000,Severe
+HONDA,Pilot,Fender,8000,Moderate
+HONDA,Pilot,Light,5000,Minor
+HONDA,Pilot,Windshield,12000,Moderate
+HONDA,CR-V,Bonnet,20000,Severe
+HONDA,CR-V,Bumper,13000,Moderate
+HONDA,CR-V,Dickey,11000,Moderate
+HONDA,CR-V,Door,26000,Severe
+HONDA,CR-V,Fender,7500,Moderate
+HONDA,CR-V,Light,4500,Minor
+HONDA,CR-V,Windshield,11000,Moderate
+HONDA,Accord,Bonnet,22000,Severe
+HONDA,Accord,Bumper,15000,Moderate
+HONDA,Accord,Dickey,13000,Moderate
+HONDA,Accord,Door,28000,Severe
+HONDA,Accord,Fender,8000,Moderate
+HONDA,Accord,Light,5000,Minor
+HONDA,Accord,Windshield,12000,Moderate
+HONDA,Civic,Bonnet,18000,Severe
+HONDA,Civic,Bumper,12000,Moderate
+HONDA,Civic,Dickey,10000,Moderate
+HONDA,Civic,Door,24000,Severe
+HONDA,Civic,Fender,7000,Moderate
+HONDA,Civic,Light,4000,Minor
+HONDA,Civic,Windshield,10000,Moderate
+MARUTI SUZUKI,Swift,Bonnet,10000,Moderate
+MARUTI SUZUKI,Swift,Bumper,7000,Moderate
+MARUTI SUZUKI,Swift,Dickey,5000,Minor
+MARUTI SUZUKI,Swift,Door,15000,Moderate
+MARUTI SUZUKI,Swift,Fender,3000,Minor
+MARUTI SUZUKI,Swift,Light,2000,Minor
+MARUTI SUZUKI,Swift,Windshield,6000,Moderate
+MARUTI SUZUKI,Baleno,Bonnet,12000,Moderate
+MARUTI SUZUKI,Baleno,Bumper,8000,Moderate
+MARUTI SUZUKI,Baleno,Dickey,6000,Moderate
+MARUTI SUZUKI,Baleno,Door,18000,Severe
+MARUTI SUZUKI,Baleno,Fender,4000,Minor
+MARUTI SUZUKI,Baleno,Light,2500,Minor
+MARUTI SUZUKI,Baleno,Windshield,7000,Moderate
+MARUTI SUZUKI,Vitara Brezza,Bonnet,14000,Moderate
+MARUTI SUZUKI,Vitara Brezza,Bumper,9000,Moderate
+MARUTI SUZUKI,Vitara Brezza,Dickey,7000,Moderate
+MARUTI SUZUKI,Vitara Brezza,Door,20000,Severe
+MARUTI SUZUKI,Vitara Brezza,Fender,4500,Minor
+MARUTI SUZUKI,Vitara Brezza,Light,2800,Minor
+MARUTI SUZUKI,Vitara Brezza,Windshield,8000,Moderate
+MARUTI SUZUKI,Wagon R,Bonnet,12000,Moderate
+MARUTI SUZUKI,Wagon R,Bumper,8000,Moderate
+MARUTI SUZUKI,Wagon R,Dickey,6000,Moderate
+MARUTI SUZUKI,Wagon R,Door,18000,Severe
+MARUTI SUZUKI,Wagon R,Fender,4000,Minor
+MARUTI SUZUKI,Wagon R,Light,2500,Minor
+MARUTI SUZUKI,Wagon R,Windshield,7000,Moderate
+MARUTI SUZUKI,Ertiga,Bonnet,16000,Severe
+MARUTI SUZUKI,Ertiga,Bumper,11000,Moderate
+MARUTI SUZUKI,Ertiga,Dickey,9000,Moderate
+MARUTI SUZUKI,Ertiga,Door,22000,Severe
+MARUTI SUZUKI,Ertiga,Fender,6000,Moderate
+MARUTI SUZUKI,Ertiga,Light,3500,Minor
+MARUTI SUZUKI,Ertiga,Windshield,9000,Moderate
+MARUTI SUZUKI,Grand Vitara,Bonnet,18000,Severe
+MARUTI SUZUKI,Grand Vitara,Bumper,12000,Moderate
+MARUTI SUZUKI,Grand Vitara,Dickey,10000,Moderate
+MARUTI SUZUKI,Grand Vitara,Door,24000,Severe
+MARUTI SUZUKI,Grand Vitara,Fender,7000,Moderate
+MARUTI SUZUKI,Grand Vitara,Light,4000,Minor
+MARUTI SUZUKI,Grand Vitara,Windshield,10000,Moderate
+TOYOTA,Corolla,Bonnet,20000,Severe
+TOYOTA,Corolla,Bumper,13000,Moderate
+TOYOTA,Corolla,Dickey,11000,Moderate
+TOYOTA,Corolla,Door,26000,Severe
+TOYOTA,Corolla,Fender,7500,Moderate
+TOYOTA,Corolla,Light,4500,Minor
+TOYOTA,Corolla,Windshield,11000,Moderate
+TOYOTA,Camry,Bonnet,22000,Severe
+TOYOTA,Camry,Bumper,15000,Moderate
+TOYOTA,Camry,Dickey,13000,Moderate
+TOYOTA,Camry,Door,28000,Severe
+TOYOTA,Camry,Fender,8000,Moderate
+TOYOTA,Camry,Light,5000,Minor
+TOYOTA,Camry,Windshield,12000,Moderate
+TOYOTA,Fortuner,Bonnet,25000,Severe
+TOYOTA,Fortuner,Bumper,17000,Severe
+TOYOTA,Fortuner,Dickey,15000,Moderate
+TOYOTA,Fortuner,Door,30000,Severe
+TOYOTA,Fortuner,Fender,9000,Moderate
+TOYOTA,Fortuner,Light,6000,Moderate
+TOYOTA,Fortuner,Windshield,14000,Moderate
+TOYOTA,Innova,Bonnet,23000,Severe
+TOYOTA,Innova,Bumper,16000,Severe
+TOYOTA,Innova,Dickey,14000,Moderate
+TOYOTA,Innova,Door,29000,Severe
+TOYOTA,Innova,Fender,8500,Moderate
+TOYOTA,Innova,Light,5500,Moderate
+TOYOTA,Innova,Windshield,13000,Moderate
+TOYOTA,Yaris,Bonnet,18000,Severe
+TOYOTA,Yaris,Bumper,12000,Moderate
+TOYOTA,Yaris,Dickey,10000,Moderate
+TOYOTA,Yaris,Door,24000,Severe
+TOYOTA,Yaris,Fender,7000,Moderate
+TOYOTA,Yaris,Light,4000,Minor
+TOYOTA,Yaris,Windshield,10000,Moderate
+HYUNDAI,i20,Bonnet,15000,Moderate
+HYUNDAI,i20,Bumper,10000,Moderate
+HYUNDAI,i20,Dickey,8000,Moderate
+HYUNDAI,i20,Door,20000,Severe
+HYUNDAI,i20,Fender,5000,Minor
+HYUNDAI,i20,Light,3000,Minor
+HYUNDAI,i20,Windshield,8000,Moderate
+HYUNDAI,Creta,Bonnet,18000,Severe
+HYUNDAI,Creta,Bumper,12000,Moderate
+HYUNDAI,Creta,Dickey,10000,Moderate
+HYUNDAI,Creta,Door,24000,Severe
+HYUNDAI,Creta,Fender,7000,Moderate
+HYUNDAI,Creta,Light,4000,Minor
+HYUNDAI,Creta,Windshield,10000,Moderate
+HYUNDAI,Verna,Bonnet,16000,Severe
+HYUNDAI,Verna,Bumper,11000,Moderate
+HYUNDAI,Verna,Dickey,9000,Moderate
+HYUNDAI,Verna,Door,22000,Severe
+HYUNDAI,Verna,Fender,6000,Moderate
+HYUNDAI,Verna,Light,3500,Minor
+HYUNDAI,Verna,Windshield,9000,Moderate
+HYUNDAI,Venue,Bonnet,17000,Severe
+HYUNDAI,Venue,Bumper,11500,Moderate
+HYUNDAI,Venue,Dickey,9500,Moderate
+HYUNDAI,Venue,Door,23000,Severe
+HYUNDAI,Venue,Fender,6500,Moderate
+HYUNDAI,Venue,Light,3750,Minor
+HYUNDAI,Venue,Windshield,9500,Moderate
+HYUNDAI,Tucson,Bonnet,20000,Severe
+HYUNDAI,Tucson,Bumper,13000,Moderate
+HYUNDAI,Tucson,Dickey,11000,Moderate
+HYUNDAI,Tucson,Door,26000,Severe
+HYUNDAI,Tucson,Fender,7500,Moderate
+HYUNDAI,Tucson,Light,4500,Minor
+HYUNDAI,Tucson,Windshield,11000,Moderate
+NISSAN,Altima,Bonnet,18000,Severe
+NISSAN,Altima,Bumper,13000,Moderate
+NISSAN,Altima,Dickey,11000,Moderate
+NISSAN,Altima,Door,24000,Severe
+NISSAN,Altima,Fender,7000,Moderate
+NISSAN,Altima,Light,4000,Minor
+NISSAN,Altima,Windshield,10000,Moderate
+NISSAN,Rogue,Bonnet,20000,Severe
+NISSAN,Rogue,Bumper,14000,Moderate
+NISSAN,Rogue,Dickey,12000,Moderate
+NISSAN,Rogue,Door,26000,Severe
+NISSAN,Rogue,Fender,7500,Moderate
+NISSAN,Rogue,Light,4500,Minor
+NISSAN,Rogue,Windshield,11000,Moderate
+NISSAN,Sentra,Bonnet,17000,Severe
+NISSAN,Sentra,Bumper,12000,Moderate
+NISSAN,Sentra,Dickey,10000,Moderate
+NISSAN,Sentra,Door,22000,Severe
+NISSAN,Sentra,Fender,6500,Moderate
+NISSAN,Sentra,Light,3750,Minor
+NISSAN,Sentra,Windshield,9500,Moderate
+NISSAN,Pathfinder,Bonnet,18000,Severe
+NISSAN,Pathfinder,Bumper,13000,Moderate
+NISSAN,Pathfinder,Dickey,11000,Moderate
+NISSAN,Pathfinder,Door,24000,Severe
+NISSAN,Pathfinder,Fender,7000,Moderate
+NISSAN,Pathfinder,Light,4000,Minor
+NISSAN,Pathfinder,Windshield,10000,Moderate
+NISSAN,Titan,Bonnet,20000,Severe
+NISSAN,Titan,Bumper,14000,Moderate
+NISSAN,Titan,Dickey,12000,Moderate
+NISSAN,Titan,Door,26000,Severe
+NISSAN,Titan,Fender,7500,Moderate
+NISSAN,Titan,Light,4500,Minor
+NISSAN,Titan,Windshield,11000,Moderate
+SKODA,Octavia,Bonnet,20000,Severe
+SKODA,Octavia,Bumper,14000,Moderate
+SKODA,Octavia,Dickey,12000,Moderate
+SKODA,Octavia,Door,26000,Severe
+SKODA,Octavia,Fender,7500,Moderate
+SKODA,Octavia,Light,4500,Minor
+SKODA,Octavia,Windshield,11000,Moderate
+SKODA,Superb,Bonnet,22000,Severe
+SKODA,Superb,Bumper,15000,Moderate
+SKODA,Superb,Dickey,13000,Moderate
+SKODA,Superb,Door,28000,Severe
+SKODA,Superb,Fender,8000,Moderate
+SKODA,Superb,Light,5000,Minor
+SKODA,Superb,Windshield,12000,Moderate
+SKODA,Rapid,Bonnet,18000,Severe
+SKODA,Rapid,Bumper,12000,Moderate
+SKODA,Rapid,Dickey,10000,Moderate
+SKODA,Rapid,Door,24000,Severe
+SKODA,Rapid,Fender,7000,Moderate
+SKODA,Rapid,Light,4000,Minor
+SKODA,Rapid,Windshield,10000,Moderate
+SKODA,Kodiaq,Bonnet,22000,Severe
+SKODA,Kodiaq,Bumper,15000,Moderate
+SKODA,Kodiaq,Dickey,13000,Moderate
+SKODA,Kodiaq,Door,28000,Severe
+SKODA,Kodiaq,Fender,8000,Moderate
+SKODA,Kodiaq,Light,5000,Minor
+SKODA,Kodiaq,Windshield,12000,Moderate
+SKODA,Karoq,Bonnet,19000,Severe
+SKODA,Karoq,Bumper,13500,Moderate
+SKODA,Karoq,Dickey,11500,Moderate
+SKODA,Karoq,Door,25000,Severe
+SKODA,Karoq,Fender,7250,Moderate
+SKODA,Karoq,Light,4250,Minor
+SKODA,Karoq,Windshield,10500,Moderate
+TATA,Nexon,Bonnet,9000,Moderate
+TATA,Nexon,Bumper,8500,Moderate
+TATA,Nexon,Door,12000,Moderate
+TATA,Nexon,Light,4000,Severe
+TATA,Nexon,Windshield,10000,Minor
+TATA,Nexon,Fender,6000,Minor
+TATA,Nexon,Dickey,7500,Moderate
+TATA,Punch,Bonnet,9000,Moderate
+TATA,Punch,Bumper,8500,Moderate
+TATA,Punch,Door,12000,Moderate
+TATA,Punch,Light,4000,Severe
+TATA,Punch,Windshield,10000,Minor
+TATA,Punch,Fender,6000,Minor
+TATA,Punch,Dickey,7500,Moderate
+TATA,Altroz,Bonnet,9000,Severe
+TATA,Altroz,Bumper,8500,Moderate
+TATA,Altroz,Door,12000,Moderate
+TATA,Altroz,Light,4000,Severe
+TATA,Altroz,Windshield,10000,Moderate
+TATA,Altroz,Fender,6000,Minor
+TATA,Altroz,Dickey,7500,Moderate
+MAHINDRA,Thar,Bonnet,9000,Moderate
+MAHINDRA,Thar,Bumper,8500,Moderate
+MAHINDRA,Thar,Door,12000,Moderate
+MAHINDRA,Thar,Light,4000,Severe
+MAHINDRA,Thar,Windshield,10000,Minor
+MAHINDRA,Thar,Fender,6000,Minor
+MAHINDRA,Thar,Dickey,7500,Moderate
+MAHINDRA,Scorpio N,Bonnet,9000,Severe
+MAHINDRA,Scorpio N,Bumper,8500,Moderate
+MAHINDRA,Scorpio N,Door,12000,Moderate
+MAHINDRA,Scorpio N,Light,4000,Severe
+MAHINDRA,Scorpio N,Windshield,10000,Moderate
+MAHINDRA,Scorpio N,Fender,6000,Minor
+MAHINDRA,Scorpio N,Dickey,7500,Moderate
+MAHINDRA,XUV700,Bonnet,9000,Severe
+MAHINDRA,XUV700,Bumper,8500,Moderate
+MAHINDRA,XUV700,Door,12000,Moderate
+MAHINDRA,XUV700,Light,4000,Severe
+MAHINDRA,XUV700,Windshield,10000,Moderate
+MAHINDRA,XUV700,Fender,6000,Minor
+MAHINDRA,XUV700,Dickey,7500,Moderate
+KIA,Seltos,Bonnet,9000,Severe
+KIA,Seltos,Bumper,8500,Moderate
+KIA,Seltos,Door,12000,Moderate
+KIA,Seltos,Light,4000,Severe
+KIA,Seltos,Windshield,10000,Moderate
+KIA,Seltos,Fender,6000,Minor
+KIA,Seltos,Dickey,7500,Moderate
+KIA,Sonet,Bonnet,9000,Severe
+KIA,Sonet,Bumper,8500,Moderate
+KIA,Sonet,Door,12000,Moderate
+KIA,Sonet,Light,4000,Severe
+KIA,Sonet,Windshield,10000,Moderate
+KIA,Sonet,Fender,6000,Minor
+KIA,Sonet,Dickey,7500,Moderate
+TOYOTA,Innova Crysta,Bonnet,9000,Severe
+TOYOTA,Innova Crysta,Bumper,8500,Moderate
+TOYOTA,Innova Crysta,Door,12000,Moderate
+TOYOTA,Innova Crysta,Light,4000,Severe
+TOYOTA,Innova Crysta,Windshield,10000,Moderate
+TOYOTA,Innova Crysta,Fender,6000,Minor
+TOYOTA,Innova Crysta,Dickey,7500,Moderate
+MARUTI,Swift,Bonnet,9000,Moderate
+MARUTI,Swift,Bumper,8500,Moderate
+MARUTI,Swift,Door,12000,Minor
+MARUTI,Swift,Light,4000,Moderate
+MARUTI,Swift,Windshield,10000,Minor
+MARUTI,Swift,Fender,6000,Minor
+MARUTI,Swift,Dickey,7500,Moderate
+MARUTI,Baleno,Bonnet,9000,Moderate
+MARUTI,Baleno,Bumper,8500,Moderate
+MARUTI,Baleno,Door,12000,Moderate
+MARUTI,Baleno,Light,4000,Severe
+MARUTI,Baleno,Windshield,10000,Minor
+MARUTI,Baleno,Fender,6000,Minor
+MARUTI,Baleno,Dickey,7500,Moderate
+MARUTI,Brezza,Bonnet,9000,Moderate
+MARUTI,Brezza,Bumper,8500,Moderate
+MARUTI,Brezza,Door,12000,Moderate
+MARUTI,Brezza,Light,4000,Severe
+MARUTI,Brezza,Windshield,10000,Minor
+MARUTI,Brezza,Fender,6000,Minor
+MARUTI,Brezza,Dickey,7500,Moderate
+TESLA,Model 3,Bonnet,9000,Moderate
+TESLA,Model 3,Bumper,8500,Moderate
+TESLA,Model 3,Door,12000,Moderate
+TESLA,Model 3,Light,4000,Severe
+TESLA,Model 3,Windshield,10000,Minor
+TESLA,Model 3,Fender,6000,Minor
+TESLA,Model 3,Dickey,7500,Moderate
+TESLA,Model S,Bonnet,9000,Severe
+TESLA,Model S,Bumper,8500,Moderate
+TESLA,Model S,Door,12000,Moderate
+TESLA,Model S,Light,4000,Severe
+TESLA,Model S,Windshield,10000,Moderate
+TESLA,Model S,Fender,6000,Minor
+TESLA,Model S,Dickey,7500,Moderate
